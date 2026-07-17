@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Class</string>
+    <string name="student_list">Student List</string>
+    <string name="fees">Fees</string>
+    <string name="date">Date</string>
+    <string name="teacher_name">Teacher Name</string>
+    <string name="amount">Amount</string>
+</resources>

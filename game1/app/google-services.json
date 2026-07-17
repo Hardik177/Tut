@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "90752090468",
+    "firebase_url": "https://game1-dfbc8.firebaseio.com",
+    "project_id": "game1-dfbc8",
+    "storage_bucket": "game1-dfbc8.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:90752090468:android:4c20daf684e53e5320ba71",
+        "android_client_info": {
+          "package_name": "com.example.game1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "90752090468-nl6kurig4jsl2q6tesf0ulf4bv6s1d1t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.game1",
+            "certificate_hash": "7d9d874758bc191cd364b2b8bdb61aca65cf7581"
+          }
+        },
+        {
+          "client_id": "90752090468-ohmrqvcfi0gjj226dq781bj7pl644vhk.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAA4LBqC-oj5Af-0GxfkdIUnz6r3xISOKM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "90752090468-ohmrqvcfi0gjj226dq781bj7pl644vhk.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

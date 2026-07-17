@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "14572975364",
+    "firebase_url": "https://tution-bd352.firebaseio.com",
+    "project_id": "tution-bd352",
+    "storage_bucket": "tution-bd352.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:14572975364:android:a72647bab4bf856a11cc51",
+        "android_client_info": {
+          "package_name": "com.example.tut1"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "14572975364-h33prt14g04urrouu3ibd7c81kk29uf6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.tut1",
+            "certificate_hash": "7d9d874758bc191cd364b2b8bdb61aca65cf7581"
+          }
+        },
+        {
+          "client_id": "14572975364-aer06fh69ddba5bdrq2iifjs360eh54h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAaysy47g_rMOtD9IX_JZ5CipbrVO_EVUw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "14572975364-aer06fh69ddba5bdrq2iifjs360eh54h.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
